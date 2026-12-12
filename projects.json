@@ -32,7 +32,7 @@
         "image": "./images/cocktail-club.png",
         "imageAlt": "Pocket Cocktail Club preview",
         "description": "En digital receptbok och inspiration för drinkentusiaster. Låter användaren upptäcka nya favoritrecept baserat på klassiker, ingredienser till hands eller personlig smakprofil.",
-        "tags":["Java", "Spring Boot", "MySQL", "HTML", "CSS", "JavaScript"],
+        "tags":["Java", "Spring Boot", "PostgreSQL", "HTML", "CSS", "JavaScript"],
         "link": "pages/cocktail-club.html"
     },
     {
