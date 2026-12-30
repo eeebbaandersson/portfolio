@@ -213,7 +213,7 @@ section {
     align-items: center;
     justify-content: center;
     gap: 0.4rem;
-    padding: 0.6rem 1rem;
+    padding: 0.7rem 1rem;
     background-color: var(--bg-tag);
     color: var(--text-primary);
     border: 1px solid var(--border-subtle);
@@ -427,7 +427,7 @@ section {
     background-color: var(--bg-tag);
     color: var(--text-primary);
     border: 1px solid var(--border-subtle);
-    padding: 0.35rem 0.85rem;
+    padding: 0.40rem 0.85rem;
     border-radius: var(--border-radius-tag);
     font-size: 0.85rem;
     font-weight: 500;
